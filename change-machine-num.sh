@@ -21,9 +21,9 @@ cat ~/change-machine-num/mpd.hosts > ~/mpd.hosts
 
 # Configure the new hadoop file system
 ~/hadoop-3.4.1/bin/hdfs dfs -mkdir /user
-~/hadoop-3.4.1/bin/hdfs dfs -mkdir /user/david16
-~/hadoop-3.4.1/bin/hdfs dfs -chown david16:david16 /user/david16
-~/hadoop-3.4.1/bin/hdfs dfsadmin -setSpaceQuota 10g /user/david16
+~/hadoop-3.4.1/bin/hdfs dfs -mkdir /user/<username>
+~/hadoop-3.4.1/bin/hdfs dfs -chown <username>:<username> /user/<username>
+~/hadoop-3.4.1/bin/hdfs dfsadmin -setSpaceQuota 10g /user/<username>
 
 # Turn on mpd with the correct amount of nodes
 CSSmpdboot -n $1 -v
